@@ -152,7 +152,7 @@ Servicios externos:
 |---------|-----|--------------|
 | **Supabase** | Auth, PostgreSQL, Storage de imágenes | `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` |
 | **n8n** | Backend AI: escaneo de etiquetas, sommelier, estadísticas | `VITE_N8N_BASE_URL` |
-| **OpenAI** | Usado por n8n internamente (GPT-4o / gpt-image-1) | Credencial en n8n, no en el cliente |
+| **OpenAI** | Usado por n8n internamente (GPT-4o / gpt-image-2.6-sunburst) | Credencial en n8n, no en el cliente |
 | **Dokploy** | Hosting de producción de la PWA (`vinoteca-web`, `https://vinoteca.rabadanhouse.space`) | Build del `Dockerfile` (Node 24 → nginx) desde `master`; autodeploy al hacer push |
 
 ### Despliegue (Dokploy)
